@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output (rebuilt during Capawesome Cloud builds)
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor & OS files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.local
+
+# Native build artifacts (keep ios/App project source tracked for Capawesome Cloud!)
+ios/App/Pods/
+ios/App/build/
+ios/DerivedData/
+ios/App/App/public/
+*.xcarchive
+*.ipa
