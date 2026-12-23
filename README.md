@@ -27,6 +27,15 @@ When you change web code and want to refresh the native iOS project locally:
 npm run cap:sync
 ```
 
+## Installing on iPhone with AltStore (Free — GitHub Actions)
+
+This repo includes [`.github/workflows/ios-unsigned-ipa.yml`](.github/workflows/ios-unsigned-ipa.yml), which compiles an unsigned iOS device (`iphoneos`) `.ipa` on GitHub's macOS runners whenever you push to `main` (or trigger it manually under **Actions → Run workflow**).
+
+1. Push your changes to `main` on GitHub.
+2. Open the **Actions** tab on GitHub, click the **Build Unsigned iOS IPA (AltStore)** run, and wait for it to finish.
+3. Download the **`To-Do-iOS-IPA`** artifact and unzip it to get **`To-Do.ipa`**.
+4. Transfer `To-Do.ipa` to your iPhone (iCloud Drive, Files, etc.), open **AltStore → My Apps → `+`**, and select `To-Do.ipa` to sign & install it with your free Apple ID.
+
 ## Building for iOS on Capawesome Cloud
 
 > **Bundle ID:** `com.artur.todoios` (configured in `capacitor.config.ts` and `ios/App/App.xcodeproj/project.pbxproj`). Change this to your own reverse-domain identifier before creating an App Store / TestFlight build.
